@@ -37,7 +37,7 @@ TACTIQ-AI/
 1. Clone this repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/wilfredsutheesh-jpg/TACTIQ-AI.git
 ```
 
 2. Enter the project folder:
